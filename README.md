@@ -113,3 +113,4 @@ Found something cool? Please, **[contribute](contributing.md)**!
 
 * [Aeux](https://aeux.io/) - Easily move Figma designs to Adobe After Effects.
 * [Figma to Sketch/XD Converter](https://magicul.io) - Allows you to convert and open Figma designs in Sketch and Adobe XD.
+* [Lofting](https://lofting.dev/) - Browser extension for Chrome and Firefox that copies a web page, or a whole site, into Figma as editable layers.
